@@ -1,6 +1,6 @@
 prix_compte = float(input('Prix au compteur : '))
 print(type(prix_compte))
-heur = int(input('Heure (0 à 23) : '))
+heur = float(input('Heure (0 à 23) : '))
 if heur<0 or heur>23 :
     print('erreur,heur entre 00h et 23h')
 elif prix_compte <0 :
