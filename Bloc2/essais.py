@@ -27,14 +27,13 @@ majeur
 majeur 
  """
 note = 16
-""" if note >= 14:
-    print("bien") """
 if note >= 10:
     print("passable")
-else:
-    print("non admis")
+if note >= 14:
+    print("bein")
 """ 
-=> passaple parceque  16 > 10 (la 1er condition est note>=10)
+=> passaple 
+bein
  """
 print(note>0 and note<20)
 print(note<0 or note>20 )
