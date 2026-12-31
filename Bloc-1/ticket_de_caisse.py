@@ -1,12 +1,3 @@
-""" Article : Cahier
-Prix : 12.5
-Quantité : 3
-Remise en % : 10
-3 x Cahier
-Total   : 37.50 DH
-Remise  : 3.75 DH 
-À payer : 33.75 DH
-"""
 article = input("Article : ")
 price = float(input("Prix : "))
 quatity = int(input("Quantité :  "))
